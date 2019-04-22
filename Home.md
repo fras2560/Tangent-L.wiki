@@ -28,6 +28,6 @@ Here is a list of some basic programs used for my Masters to get your started
 ***
 # Some helpful programs
 ***
-* [Luke](https://github.com/DmitryKey/luke/releases/tag/luke-6.6.0)
+* [Luke](https://github.com/DmitryKey/luke/releases/tag/luke-6.6.0) - useful for examining a Lucene index
 
 
